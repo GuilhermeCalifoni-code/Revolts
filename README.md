@@ -1,4 +1,6 @@
-# ⚡ Revolts⚡
+# Revolts — Energy Monitoring Dashboard
+
+> Full-stack energy analytics project · Python, Flask, PostgreSQL and web dashboards.
 
 **EnergyControl Pro** é uma aplicação web completa para monitoramento e gerenciamento de consumo de energia elétrica, desenvolvida como um projeto full-stack utilizando Python com Flask no backend e uma interface rica com HTML, CSS e JavaScript no frontend. A aplicação se conecta a um banco de dados PostgreSQL (via Supabase) para armazenar e processar dados de consumo em tempo real.
 
